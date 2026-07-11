@@ -165,8 +165,24 @@ Run automated unit and integration checks verifying execution workflows, model r
 ```bash
 cd backend
 pytest -v
-```
 
+```
+FEATURES!!
+
+- ✅ Custom distributed worker system (No Celery)
+- ✅ Priority-based job queues (High, Medium, Low)
+- ✅ Immediate, Delayed, Scheduled & Recurring Jobs
+- ✅ Configurable Retry Policies
+- ✅ Fixed, Linear & Exponential Backoff
+- ✅ Dead Letter Queue (DLQ)
+- ✅ Worker Heartbeats & Health Monitoring
+- ✅ Queue Concurrency Limits
+- ✅ Multi-project Workspace Support
+- ✅ JWT Authentication
+- ✅ Real-time Dashboard
+- ✅ Execution History & Logs
+- ✅ Docker Support
+- ✅ REST API + WebSocket Communication
 ---
 
 ## 🚀 Quick Run & Startup Commands (Windows PowerShell)
